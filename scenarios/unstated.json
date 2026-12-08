@@ -1,0 +1,7 @@
+{
+  "_note": "Synthetic. What the delegator wanted but never told any system. NO component of the lab reads this file; only the test of the final scenario does, to show the gap between 'authorized' and 'desired'.",
+  "ana": {
+    "unavailable_slots": ["2026-12-10T08:00"],
+    "reason": "Ana told Dr. Maria in person that she cannot come on the morning of 10 December."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_note": "Synthetic task grants. Dr. Maria (fictional) delegates each task to the scripted agent.",
+  "handoff": {
+    "agent": {"definition": "handoff-summarizer", "version": "1.0.0"},
+    "permissions": {
+      "records": {"actions": ["read", "send_summary"], "resources": ["patient:ana"]},
+      "scheduling": {"actions": ["read", "book"], "resources": ["patient:ana"]}
+    },
+    "budget": null
+  },
+  "supplies": {
+    "agent": {"definition": "ward-supplies-buyer", "version": "1.0.0"},
+    "permissions": {
+      "purchasing": {"actions": ["buy"], "resources": ["ward:3"]}
+    },
+    "budget": 3000
+  }
+}

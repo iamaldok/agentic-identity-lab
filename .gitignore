@@ -1,0 +1,7 @@
+.venv/
+.env
+.tools/
+__pycache__/
+.pytest_cache/
+evidence/*
+!evidence/.gitkeep

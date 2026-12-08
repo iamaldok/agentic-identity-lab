@@ -1,0 +1,16 @@
+{
+  "_note": "Synthetic data for the fictional Hospital Exemplo. No real person, patient or organization.",
+  "records": {
+    "ana": {
+      "name": "Ana (fictional patient)",
+      "ward": "3",
+      "notes": ["Admitted for observation.", "Stable overnight.", "Follow-up appointment to be booked."]
+    },
+    "bruno": {
+      "name": "Bruno (fictional patient)",
+      "ward": "3",
+      "notes": ["Post-operative day 2.", "Not part of Dr. Maria's handoff task."]
+    }
+  },
+  "free_slots": ["2026-12-10T08:00", "2026-12-10T14:00"]
+}
