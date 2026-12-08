@@ -110,8 +110,9 @@ o emissor estiver fora do ar, nenhuma ação do agente passa.
 ## Integração contínua
 
 O arquivo `.github/workflows/ci.yml` roda os mesmos comandos (`up`, `test`,
-`down`) a cada envio de código. Ele está escrito, mas **nunca foi executado**,
-porque o repositório ainda não foi publicado.
+`down`) a cada envio de código. Ele foi executado uma vez, em 08/12/2026, num executor Linux
+(`ubuntu-24.04`) do GitHub: 13 de 13 testes de política e 46 cenários
+passaram. Uma execução é uma observação, não uma prova de estabilidade.
 
 ## O que a arquitetura não resolve
 

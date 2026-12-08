@@ -108,7 +108,7 @@ Vocabulary used in every document of this repository:
 | Fail closed when the issuer is unreachable | Tested, with negative control |
 | Fail closed when the policy engine is unreachable | Tested (no negative control) |
 | Evidence written only by the gateway | Tested |
-| GitHub Actions workflow (`.github/workflows/ci.yml`) | Implemented, not run |
+| GitHub Actions workflow (`.github/workflows/ci.yml`) | Run once (2026-12-08, ubuntu-24.04): 13/13 policy tests, 46 scenarios passed |
 | Scripted end-to-end run (`demo`) | Demonstrated |
 | Behaviour with a real language model | Out of scope for v1 |
 | Compromised issuer, gateway, policy engine, database | Out of scope |

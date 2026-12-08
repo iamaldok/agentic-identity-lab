@@ -214,13 +214,19 @@ denied; the wider sub-agent credential refused; the direct call rejected.
 - Reconciliation of an operation that the service never saw (resolved to `not_performed`).
 - Evidence records for approval requests made with an invalid credential.
 
+## Continuous integration: run once
+
+- `.github/workflows/ci.yml`: on every push and pull request, a GitHub Actions
+  job installs the test dependencies and runs `python scripts/lab.py up`,
+  `test` and `down`, with the actions pinned by commit.
+- First execution: 2026-12-08, on a GitHub-hosted `ubuntu-24.04` runner, for
+  the initial commit. Result: `opa test` `PASS: 13/13`; pytest
+  `46 passed in 38.19s`. This is a second configuration besides the local
+  Windows + Docker Desktop run described above. One passing run is one
+  observation, not a stability claim.
+
 ## Implemented, not run
 
-- **Continuous integration** (`.github/workflows/ci.yml`): on every push and
-  pull request, a GitHub Actions job installs the test dependencies and runs
-  `python scripts/lab.py up`, `test` and `down`, with the actions pinned by
-  commit. The repository had not been published when this was written, so the
-  workflow has **never been executed**. Nothing is claimed about its result.
 - `make up`, `make test`, `make demo`, `make down` (thin wrappers; `make` was
   not available on the machine of the run).
 

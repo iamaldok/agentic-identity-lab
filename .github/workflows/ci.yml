@@ -1,6 +1,5 @@
 # Runs the same commands a person runs locally (scripts/lab.py).
-# Status: implemented, never run. This repository had not been published when
-# the workflow was written, so there is no CI result to report.
+# First run: 2026-12-08 (see GUARANTEES.md for the recorded result).
 name: ci
 
 on:

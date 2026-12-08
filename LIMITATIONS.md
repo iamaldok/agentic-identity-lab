@@ -90,7 +90,7 @@ What this lab does not show. If something is not listed as tested in
 - Containers run as root. Images are not hardened.
 - Dependencies are pinned by version, not by hash.
 - The outage tests need the `docker` command on the machine that runs pytest.
-- The GitHub Actions workflow has never been executed (nothing was published).
+- The GitHub Actions workflow has been executed once (2026-12-08, ubuntu-24.04, all tests passed). One run says nothing about flakiness.
 
 ## Not done in v1
 
